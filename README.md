@@ -9,6 +9,7 @@ I enjoy turning complex business problems into **data-driven, efficient and auto
 
 - **Fintech-Insight-System-Analytics**  
   Financial Insight System for **claims & commission analytics**, combining SQL, BI and LLM-assisted insights.
+  IFRS17/FCA-compliant insurance analytics demo: synthetic data generator, Python KPI engine, SQL reports, and BI dashboards (Power BI / Tableau).
 
 - **Outfit-Rating-Mobile-App**  
   An experimental **AI-powered outfit rating app** (TypeScript) to explore user experience, scoring logic and ML-assisted feedback.
