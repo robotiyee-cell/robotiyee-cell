@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm robotiyee
 
-<!--
-**robotiyee-cell/robotiyee-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Business Analyst in Fintech with a focus on **core banking, digital lending, data & AI analytics**.  
+I enjoy turning complex business problems into **data-driven, efficient and automatable solutions**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 What I work on
+
+- **Fintech-Insight-System-Analytics**  
+  Financial Insight System for **claims & commission analytics**, combining SQL, BI and LLM-assisted insights.
+
+- **Outfit-Rating-Mobile-App**  
+  An experimental **AI-powered outfit rating app** (TypeScript) to explore user experience, scoring logic and ML-assisted feedback.
+
+- **Process-Change-Impact-Automation-Plugin-PCIA-** *(private)*  
+  A demo tool to simulate **process change impact** in SDLC / delivery environments and support decision-making.
+
+- **BioOptiLife**  
+  A **bioinformatics & optimisation framework** to explore how data analytics can be applied beyond finance.
+
+---
+
+## 🛠 Tech & Methods
+
+- **Languages & Analytics**: SQL, Python, Pandas  
+- **BI & Reporting**: Power BI, Tableau  
+- **Methods**: IIBA BABOK mindset, BPMN, UML, Agile (Scrum), SDLC  
+- **Architecture Exposure**: Microservices, Data Warehouse (DWH), ETL  
+- **Tools**: Jira, Azure DevOps, Confluence, Draw.io, Miro  
+- **AI & LLM**: LLM-based analytics, automated reporting & insight generation
+
+---
+
+
+## 🧠 Personal interests
+
+- Data analytics in **bioinformatics**  
+- **Mindfulness**, cognitive behavioral learning and healthy living  
+- **Archaeology and cultural heritage**, inspired by the Anatolian region  
+- Exploring **sci-fi literature** and technological innovations for inspiration and cognitive development  
+
+---
+
+## 🤝 Let’s connect
+
+I’m open to remote collaboration, idea exchange and feedback on my projects.  
+Feel free to open an issue, start a discussion or reach out via email: **sengmgn@gmail.com**
