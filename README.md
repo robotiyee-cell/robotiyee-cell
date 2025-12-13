@@ -7,18 +7,12 @@ I enjoy turning complex business problems into **data-driven, efficient and auto
 
 ## 🧩 What I work on
 
+- **Core-Banking-Modernization (Monolith → Microservices)** *(WIP)*  
+  A conceptual modernization case study for **loan (personal/SME)** and **deposit** domains, focusing on **DDD boundaries, API contracts, event-driven flows**, and BA/Architect documentation (FRD, NFR, BPMN, sequence diagrams).
+
 - **Fintech-Insight-System-Analytics**  
-  Financial Insight System for **claims & commission analytics**, combining SQL, BI and LLM-assisted insights.
+  Financial Insight System for **claims & commission analytics**, combining SQL, BI and LLM-assisted insights.  
   IFRS17/FCA-compliant insurance analytics demo: synthetic data generator, Python KPI engine, SQL reports, and BI dashboards (Power BI / Tableau).
-
-- **Outfit-Rating-Mobile-App**  
-  An experimental **AI-powered outfit rating app** (TypeScript) to explore user experience, scoring logic and ML-assisted feedback.
-
-- **Process-Change-Impact-Automation-Plugin-PCIA-** *(private)*  
-  A demo tool to simulate **process change impact** in SDLC / delivery environments and support decision-making.
-
-- **BioOptiLife**  
-  A **bioinformatics & optimisation framework** to explore how data analytics can be applied beyond finance.
 
 ---
 
@@ -33,13 +27,11 @@ I enjoy turning complex business problems into **data-driven, efficient and auto
 
 ---
 
-
 ## 🧠 Personal interests
 
-- Data analytics in **bioinformatics**  
+- Data-driven problem solving, continuous learning, and system thinking 
 - **Mindfulness**, cognitive behavioral learning and healthy living  
-- **Archaeology and cultural heritage**, inspired by the Anatolian region  
-- Exploring **sci-fi literature** and technological innovations for inspiration and cognitive development  
+
 
 ---
 
@@ -47,3 +39,4 @@ I enjoy turning complex business problems into **data-driven, efficient and auto
 
 I’m open to remote collaboration, idea exchange and feedback on my projects.  
 Feel free to open an issue, start a discussion or reach out via email: **sengmgn@gmail.com**
+
